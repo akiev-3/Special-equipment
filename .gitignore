@@ -1,0 +1,5 @@
+env/
+catboost_info/
+__pycache__/
+data/
+.DS_Store
